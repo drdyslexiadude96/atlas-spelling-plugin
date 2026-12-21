@@ -1,0 +1,11 @@
+{
+  "name": "atlas-spelling",
+  "displayName": "Atlas Spelling",
+  "version": "1.0.0",
+  "description": "Teacher skills for Atlas Spelling: plan sound-by-sound spelling lessons, find patterns in a class's misspellings, and build weekly word lists grouped by sound pattern.",
+  "author": { "name": "Doctor Dyslexia Dude LLC", "url": "https://atlas.drshawnarobinson.com" },
+  "homepage": "https://claude.ai/directory/connectors/atlas-spelling",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://atlas.drshawnarobinson.com/connector/privacy",
+  "keywords": ["spelling", "phonics", "k-12", "teachers", "literacy", "education"]
+}

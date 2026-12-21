@@ -2,7 +2,7 @@
   "name": "atlas-spelling",
   "displayName": "Atlas Spelling",
   "version": "1.0.0",
-  "description": "Teacher skills for Atlas Spelling: teach a word sound by sound the Pure & Complete Phonics way, and explain learners' misspellings by sound and sound sheet.",
+  "description": "Teacher skills for Atlas Spelling: teach a word sound by sound the Pure & Complete Phonics way, and explain learners' misspellings sound by sound.",
   "author": { "name": "Doctor Dyslexia Dude LLC", "url": "https://atlas.drshawnarobinson.com" },
   "homepage": "https://claude.ai/directory/connectors/atlas-spelling",
   "license": "MIT",

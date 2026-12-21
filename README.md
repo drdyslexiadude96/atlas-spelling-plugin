@@ -5,7 +5,11 @@ Teacher skills for the Atlas Spelling connector. Atlas is a rule-based sound-to-
 ## What's included
 
 - **spelling-lesson**: opens the Atlas lesson panel to teach a word sound by sound, or the Atlas chart when a teacher is planning. Claude adds no teaching of its own: the Atlas engine and panel do the teaching.
-- **misspelling-patterns**: explains a learner's misspelling sound by sound, naming each spelling choice by its rank and Green Pages sound sheet, and summarizes a set of errors for the teacher.
+- **misspelling-patterns**: explains a learner's misspelling sound by sound in plain words, and summarizes a set of errors for the teacher.
+
+## The book
+
+The full method, with every sound and its spellings, is in *Pure & Complete Phonics* by Dr. Robert T. Nash: https://www.amazon.com/dp/1732334927
 
 ## Use it
 

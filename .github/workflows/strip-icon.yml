@@ -1,0 +1,32 @@
+name: Strip icon metadata
+on:
+  push:
+    paths:
+      - .github/workflows/strip-icon.yml
+permissions:
+  contents: write
+jobs:
+  strip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove hidden metadata from icon, then remove this workflow
+        run: |
+          cat > /tmp/strip.py <<'PY'
+          import struct,zlib
+          p='.claude-plugin/icon.png'
+          b=open(p,'rb').read()
+          out=[b[:8]];i=8
+          while i<len(b):
+              n=struct.unpack('>I',b[i:i+4])[0];t=b[i+4:i+8]
+              if t in (b'IHDR',b'PLTE',b'IDAT',b'IEND',b'tRNS'): out.append(b[i:i+12+n])
+              i+=12+n
+          open(p,'wb').write(b''.join(out))
+          PY
+          python3 /tmp/strip.py
+          git rm .github/workflows/strip-icon.yml
+          git add -A
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Remove hidden metadata from icon"
+          git push

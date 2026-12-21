@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atlas-spelling": {
+      "type": "http",
+      "url": "https://atlas.drshawnarobinson.com/mcp"
+    }
+  }
+}

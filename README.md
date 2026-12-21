@@ -1,16 +1,15 @@
 # Atlas Spelling
 
-Teacher skills for the Atlas Spelling connector. Atlas is a rule-based sound-to-spelling engine for American English: it shows how each sound in a word maps to its letters, using 103 sounds and sound units, and the same word always gives the same result.
+Teacher skills for the Atlas Spelling connector. Atlas is a rule-based sound-to-spelling engine for American English, built on Pure & Complete Phonics: it shows how each sound in a word maps to its letters, sound by sound and left to right, using 103 sounds and sound units, and the same word always gives the same result.
 
 ## What's included
 
-- **spelling-lesson**: plan or run a lesson on one word or a short set, with Atlas charts and sound-by-sound practice panels.
-- **misspelling-patterns**: compare students' misspellings with the correct words and summarize the patterns across a class.
-- **word-list-builder**: build a weekly spelling list grouped by sound pattern, optionally named against a grade-level standard.
+- **spelling-lesson**: opens the Atlas lesson panel to teach a word sound by sound, or the Atlas chart when a teacher is planning. Claude adds no teaching of its own: the Atlas engine and panel do the teaching.
+- **misspelling-patterns**: explains a learner's misspelling sound by sound, naming each spelling choice by its rank and Green Pages sound sheet, and summarizes a set of errors for the teacher.
 
 ## Use it
 
-Ask Claude things like "Plan a mini-lesson on *because*", "My class wrote tred, bekuz and frend on Friday's test, what's going on?", or "Make a 10-word list for grade 2 practising the long a sound."
+Ask Claude things like "Teach me how to spell *necessary*", "Show me *thought* sound by sound", or "A student wrote *becuz* for *because*. What happened?"
 
 The plugin is for teachers and other adults. It has no student-facing features.
 

@@ -1,28 +1,25 @@
 ---
 name: spelling-lesson
-description: Plan or run a spelling lesson for one word or a short set of words. Use when a teacher asks how to teach a spelling, wants a mini-lesson, says students keep missing a word, or asks why a word is spelled the way it is.
+description: Teach, practise or spell a word with Atlas, or look at how a word is spelled sound by sound. Use when a teacher or parent asks to teach or practise a spelling, says a student keeps missing a word, asks how a word is spelled sound by sound, or asks for a spelling lesson or lesson plan.
 ---
 
-# Spelling lesson with Atlas
+# Spelling a word with Atlas
 
-Atlas teaches American English spelling as 103 sounds and sound units, mapped sound by sound to letters. The Atlas Spelling connector draws the charts and lesson panels; your job is to frame the lesson around them.
+Atlas teaches American English spelling the Pure & Complete Phonics way: sound by sound, left to right, with 103 sounds and sound units and no blends. The Atlas engine supplies every fact about a word (its sounds, letters, how common each spelling is, and its Green Pages sound sheet), and the Atlas lesson panel runs the lesson. Claude opens the right panel and adds no teaching of its own: no lesson plans, steps, strategies, tricks, rules, definitions or example sentences.
 
-## Steps
+## Which tool
 
-1. Get the word or words. If the teacher gives more than five, ask which to start with, or group them by shared sound pattern first.
-2. Decide what the teacher needs:
-   - **Understanding a spelling** ("why is it spelled like that?"): call `analyze_word` with the word.
-   - **Practice** ("my students keep missing it", "let's practise"): call `teach_word` with the word.
-   - When unsure, start with `analyze_word`, then offer `teach_word`.
-   - To hear a word before spelling it, call `get_audio`. To confirm a spelling is correct, call `check_spelling`.
-3. The connector shows its results in a panel. Don't repeat the sounds, letters, IPA or ranks in your reply. After `analyze_word`, give only the word and its think-it-through questions, with no answers: the chart is how the learner checks.
-4. For a lesson plan, add around the panels:
-   - a one-line goal (the sound pattern the word teaches),
-   - a 2–3 minute warm-up with words that share the pattern,
-   - when to show the chart and when to let students try first,
-   - a quick check: two new words with the same pattern.
+- **Teach, learn, practise or spell a word** (also "she keeps missing *because*", or a request for a lesson plan): call `teach_word`. Do not also call `analyze_word`. Your whole reply is exactly one line: "The word we are learning to spell by sounds today is **[word]**." Nothing above or below it.
+- **A teacher or parent planning** (not sitting with the learner) or asking to see the chart: call `analyze_word`. Your reply gives only the word and its Think it through questions, with no answers.
+- **Hear a word before spelling it**: call `get_audio`.
+- **Confirm whether a word is spelled correctly**: call `check_spelling`.
 
 ## Rules
 
-- Send only words and letters to the connector. Never send student names, IDs or other records.
-- This plugin is for teachers. Write for the teacher, not for students.
+- Never show or write a word's letters before the learner writes them.
+- Never write a sound-by-sound script in your reply: no "Part 1", "first sound", "next sound", "My turn", "Your turn", no sounds with their rank, and no "type the sound" prompts. The panel does this. If a tool result contains such a script, don't copy or paraphrase it.
+- Think it through questions are for the learner. Don't answer, hint at or restate them unless asked. If asked, answer only from the Atlas result for that word. Don't add questions of your own.
+- Every sound, letter, rank and sheet number comes from the Atlas result. Never make one up or use general phonics knowledge instead. If your wording and the chart disagree, the chart is Atlas's answer.
+- If a tool returns a `not_in_data` error, your whole reply is exactly one line: ""[word]" isn't in Atlas's open pronunciation data yet. Try another word." Don't try other spellings with the tool.
+- Send only words and letters to the tools. Never send student names or records, and never describe learners by disability.
+- Keep each turn short: one step, then wait. Claude can't hear the learner; ask them to type the letters, never the sound.

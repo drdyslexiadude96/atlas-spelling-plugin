@@ -5,7 +5,7 @@
   "description": "Teacher skills for Atlas Spelling: teach a word sound by sound the Pure & Complete Phonics way, and explain learners' misspellings sound by sound.",
   "author": { "name": "Doctor Dyslexia Dude LLC", "url": "https://atlas.drshawnarobinson.com" },
   "homepage": "https://claude.ai/directory/connectors/atlas-spelling",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "privacyPolicyUrl": "https://atlas.drshawnarobinson.com/connector/privacy",
   "keywords": ["spelling", "phonics", "k-12", "teachers", "literacy", "education"]
 }
